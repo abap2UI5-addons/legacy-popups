@@ -11,6 +11,15 @@
 [![check-abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Fpopups%2Fbadges%2Fcheck-abap2ui5.json)](https://github.com/abap2UI5-addons/popups/actions/workflows/ci.yaml)
 [![abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Fpopups%2Fbadges%2Fabap2ui5.json)](https://github.com/abap2UI5-addons/popups/actions/workflows/ci.yaml)
 
+> [!WARNING]
+> **Deprecated - superseded by [ui-toolkit](https://github.com/abap2UI5-addons/ui-toolkit).**
+> popups is no longer developed. ui-toolkit combines popups, layout-management
+> and range-filter in one addon, with names of its own: `z2ui5_cl_popup_*` here are
+> `z2ui5_cl_utk_pop_*` (package `src/01`) there. Both can stay installed side by side; switch an app when you
+> are ready - see
+> [Switching from layout-management, popups or range-filter](https://github.com/abap2UI5-addons/ui-toolkit#switching-from-layout-management-popups-or-range-filter).
+> Saved data is not migrated. New apps should use ui-toolkit.
+
 **Ready-to-use popups and dialogs for your abap2UI5 apps - one `factory( )` call each.**
 Confirm, inform, select from a list, edit a text, up- and download a file,
 show a table, a PDF, HTML or messages, pick a range, a value help or a search
